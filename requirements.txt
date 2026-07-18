@@ -1,0 +1,4 @@
+pandas
+skikit
+nltk
+sklearn
