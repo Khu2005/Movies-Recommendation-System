@@ -1,5 +1,5 @@
 pandas
-scikit
+scikit-learn
 nltk
-sklearn
 streamlit
+joblib
