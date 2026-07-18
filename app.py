@@ -14,6 +14,12 @@ with open("movies.pickle",'rb') as m:
 
 similarity=joblib.load('similarity.joblib')
 
+st.write("Movies Shape :", movies.shape)
+st.write("Similarity Shape :", similarity.shape)
+st.write("Similarity Type :", type(similarity))
+st.write("Movies Columns :", movies.columns)
+
+
 # Loading similarities matrix
 #with open("similarities.pickle",'rb') as s:
     #similarities = pickle.load(s)
