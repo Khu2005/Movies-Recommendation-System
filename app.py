@@ -54,10 +54,13 @@ name_movies = st.selectbox("Enter the Movie Name",movies_name)
 # Button
 if st.button("Recommend"):
 
-    recommendations = recommend(movies_name)
+    try:
+        recommendations = recommend(movies_name)
 
-    st.write("### Recommended Movies")
+        st.write("### Recommended Movies")
 
-    for movie in recommendations:
+        for movie in recommendations:
+            st.write(movie)
 
-        st.write(movie)
+    except Exception as e:
+        st.error(e)
